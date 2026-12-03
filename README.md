@@ -2,6 +2,10 @@
 
 # Laravel Rust Segment
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-segment?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-segment/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-segment/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-segment/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-segment?style=flat-square)](LICENSE.md)
+
 [Segment](https://segment.com) client for [Laravel for Rust](https://laravel.com/rust):
 
 - Tracking API: `track`, `identify`, `page`, `batch`, plus any other call through `tracking(path, body)`;
