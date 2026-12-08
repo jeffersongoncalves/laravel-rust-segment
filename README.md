@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-segment](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-segment = { git = "https://github.com/jeffersongoncalves/laravel-rust-segment" }
+laravel-rust-segment = "0.2"
 ```
 
 ```rust
