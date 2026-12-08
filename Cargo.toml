@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-segment"
+name = "jeffersongoncalves-laravel-rust-segment"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Segment client for Laravel for Rust: track, identify, page, batch
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-segment"
 keywords = ["laravel", "segment", "analytics", "cdp", "api-client"]
+
+[lib]
+name = "laravel_rust_segment"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
